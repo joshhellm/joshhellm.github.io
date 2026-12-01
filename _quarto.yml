@@ -5,9 +5,12 @@ project:
 website:
   title: "Welcome!"
   navbar:
+    background: primary
+    search: true
     left:
       - href: index.qmd # never delete index.qmd as it is the home of the website
-        text: Home # name for home directory
+        text: " " # empty name for home directory so icon is displayed
+        icon: house-door-fill #icons.getbootstrap.com
       - courses.qmd
       - additionalpages/hobbies.qmd
 
