@@ -1,0 +1,22 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "Welcome!"
+  navbar:
+    left:
+      - href: index.qmd # nevere delete index.qmd as it is the home of the website
+        text: Home # name for home directory
+
+
+format:
+  html:
+    theme:
+      - cosmo
+      - brand
+    css: styles.css
+    toc: true # include table of contents for long pages
+
+editor: visual
+
