@@ -6,8 +6,10 @@ website:
   title: "Welcome!"
   navbar:
     left:
-      - href: index.qmd # nevere delete index.qmd as it is the home of the website
+      - href: index.qmd # never delete index.qmd as it is the home of the website
         text: Home # name for home directory
+      - courses.qmd
+      - additionalpages/hobbies.qmd
 
 
 format:

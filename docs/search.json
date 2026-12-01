@@ -2,8 +2,22 @@
   {
     "objectID": "index.html",
     "href": "index.html",
-    "title": "joshhellm.github.io",
+    "title": "Joshua Hellmann",
     "section": "",
-    "text": "This is a Quarto website.\nTo learn more about Quarto websites visit https://quarto.org/docs/websites.\n\n1 + 1\n\n[1] 2"
+    "text": "I’m a PhD Student in Biogeochemistry at the University of British Columbia\n\nEducation\n\nSchool 1\nSchool 2\nSchool 3"
+  },
+  {
+    "objectID": "additionalpages/hobbies.html",
+    "href": "additionalpages/hobbies.html",
+    "title": "Hobbies",
+    "section": "",
+    "text": "I like to bake my own bread!"
+  },
+  {
+    "objectID": "courses.html",
+    "href": "courses.html",
+    "title": "Courses",
+    "section": "",
+    "text": "Here are some courses I’ve taken at UBC:\n\nSTAT545A\nSTAT545B\nGEOS500"
   }
 ]

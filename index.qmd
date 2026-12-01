@@ -1,11 +1,21 @@
 ---
-title: "joshhellm.github.io"
+title: "Joshua Hellmann"
+about:
+  template: jolla
+  image: images/headshot.jpeg
+  links:
+    - icon: github
+      text: Github
+      href: https://github.com/joshhellm
+    - icon: linkedin
+      text: LinkedIn
+      href: https://www.linkedin.com/in/joshua-hellmann-0b33912ab/
+      
 ---
 
-This is a Quarto website.
+**I'm a PhD Student in Biogeochemistry at the University of British Columbia**
 
-To learn more about Quarto websites visit <https://quarto.org/docs/websites>.
-
-```{r}
-1 + 1
-```
+### Education
+* School 1
+* School 2
+* School 3
