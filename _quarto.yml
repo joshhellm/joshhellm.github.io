@@ -12,7 +12,18 @@ website:
         text: " " # empty name for home directory so icon is displayed
         icon: house-door-fill #icons.getbootstrap.com
       - courses.qmd
-      - additionalpages/hobbies.qmd
+      - sidebar:hobbies
+      
+  sidebar:
+    - id: hobbies
+      title: "Hobbies"
+      style: "docked"
+      background: light
+      collapse-level: 2
+      contents: 
+        - href: additionalpages/baking.qmd
+          text: "Baking"
+        - additionalpages/bouldering.qmd
 
 
 format:

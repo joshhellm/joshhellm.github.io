@@ -7,11 +7,24 @@
     "text": "I’m a PhD Student in Biogeochemistry at the University of British Columbia\n\nEducation\n\nSchool 1\nSchool 2\nSchool 3"
   },
   {
-    "objectID": "additionalpages/hobbies.html",
-    "href": "additionalpages/hobbies.html",
-    "title": "Hobbies",
+    "objectID": "additionalpages/bouldering.html",
+    "href": "additionalpages/bouldering.html",
+    "title": "bouldering",
     "section": "",
-    "text": "I like to bake my own bread!"
+    "text": "This is my climbing page",
+    "crumbs": [
+      "bouldering"
+    ]
+  },
+  {
+    "objectID": "additionalpages/baking.html",
+    "href": "additionalpages/baking.html",
+    "title": "baking",
+    "section": "",
+    "text": "This is my baking page",
+    "crumbs": [
+      "Baking"
+    ]
   },
   {
     "objectID": "courses.html",
