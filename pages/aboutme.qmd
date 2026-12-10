@@ -1,0 +1,7 @@
+---
+title: "aboutme"
+format: html
+---
+
+### About me
+I love spending time outdoors, whether hiking, camping, or biking, which may be one of the reasons I ended up in Vancouver. I'm always up for bouldering, yoga, or beach volleyball in the summer! Happy to share some of my sourdough starter or bread recipes.

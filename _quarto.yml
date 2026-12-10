@@ -11,8 +11,10 @@ website:
       - href: index.qmd # never delete index.qmd as it is the home of the website
         text: " " # empty name for home directory so icon is displayed
         icon: house-door-fill #icons.getbootstrap.com
-      - courses.qmd
+      - pages/conferences.qmd
       - sidebar:fieldwork
+      - href: pages/outreach/index.qmd
+        text: Outreach
       
   sidebar:
     - id: fieldwork

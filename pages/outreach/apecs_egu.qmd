@@ -1,0 +1,22 @@
+---
+title: "APECS Germany"
+format: html
+date: "2026-05-04"
+description: "APECS Networking Event at EGU26"
+image: /pages/outreach/apecs_egu.jpeg
+---
+
+
+Since 2025, I have been a board member at the Association of Polar Early Career Scientists (APECS) Germany. Together with my amazing fellow board members, I help build a network for early career polar scientists, organize outreach events for researchers and the general public alike, and share information about our work as Arctic and Antarctic researchers.
+
+::: callout-note
+## More information on the APECS Germany website
+
+[APECS Germany](https://apecs-germany.de/)
+:::
+
+## APECS at EGU26
+
+At EGU 2026, I co-organized a splinter meeting in collaboration with other National Committees and the APECS Executive Committee on the very first morning of the conference. We wanted to provide a dedicated space for polar early career researchers to meet people and share experiences before the week got into full swing.
+
+![Group photo of the participants. Photo credit: Axel Schlindwein.](/pages/outreach/apecs_egu.jpeg)

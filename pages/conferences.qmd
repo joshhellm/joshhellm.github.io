@@ -1,0 +1,17 @@
+---
+title: "Conferences"
+format: html
+---
+
+Here is a list of all the conferences that I've presented at:
+
+| Conference | Where? | When? | Presentation format |
+|---------------------|-------------------|----------------|----------------|
+| Bolin Days | Stockholm University | November 2025 | Poster |
+| 16th DACH Permafrost Conference | HVHS am Seddiner See, Potsdam | January 2026 | Poster (Runner-up Award) |
+| EGU | Vienna | May 2026 | Poster |
+| EcoEvo | Loon Lake Lodge, Maple Ridge | November 2026 | Poster |
+
+: {.striped .hover}
+
+

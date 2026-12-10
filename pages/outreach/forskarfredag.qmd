@@ -1,0 +1,17 @@
+---
+title: "ForskarFredag 2025"
+format: html
+date: "2025-09-26"
+description: "Exploring the Earth beneath our feet"
+image: /pages/outreach/permafrost.JPEG
+---
+
+In my position as an environmental science student ambassador at Stockholm University, I guided a hands-on permafrost workshop for a class of 17– to 18-year-old Swedish high-school students. Each group of students built a permafrost column using different amounts of soil, sand, and crushed ice. The assigned soil-sand-ice mixture for each group represented a permafrost landscape in the Arctic, showing how variable permafrost landscapes can be. By placing vegetation and 3D-printed houses on their created landscapes, we could show how thawing ground and surface collapse can impact critical infrastructure and pose a growing hazard to Indigenous communities across the Arctic.
+
+::: callout-note
+## Learn more?
+
+You can find more info about this event [here](https://www.su.se/english/divisions/department-of-environmental-science/news/articles/2025-10-13-forskarfredag-2025-exploring-the-earth-beneath-our-feet).
+:::
+
+![Permafrost columns of different soil-sand-ice mixtures representative of different permafrost landscapes across the Arctic.](/pages/outreach/permafrost.JPEG)

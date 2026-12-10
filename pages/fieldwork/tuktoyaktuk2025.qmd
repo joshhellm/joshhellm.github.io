@@ -3,12 +3,25 @@ title: "Tuktoyaktuk 2025"
 format: html
 ---
 
-As part of my master thesis at Stockholm University under the supervision of Dr. Julie Lattaud, I visited Tuktoyaktuk, which is located at the coastline of the southeastern Beaufort Sea, in Northwest Territories, Canada. 
+As part of my master thesis at Stockholm University under the supervision of Dr. Julie Lattaud, I conducted fieldwork in Tuktoyaktuk, which is located at the coastline of the southeastern Beaufort Sea, in Northwest Territories, Canada. 
 
-::: {layout="[24, 38, 38]"}
-![Caption](/pages/fieldwork/images/sedimentcore.JPEG)
+This project was looking into the effect of marine transgression, caused by rising sea levels and coastal erosion, on the CH4 production in coastal lake sediments. We collected lake sediment and surface water samples to start a 6-month anoxic incubation experiment. In addition, we analyzed lake surface greenhouse gas fluxes and sediment porewater chemistry. 
 
-![Caption](/pages/fieldwork/images/fluxes.JPEG)
+::: {.callout-tip}
+## Want to learn more about this project?
+Stay tuned! Publication in preparation...
+:::
 
-![Caption](/pages/fieldwork/images/pingus.JPEG)
+I'm deeply grateful to the community of Tuktoyaktuk for allowing us to conduct research in the Inuvialuit Settlement Region and for their guidance and support. I would also like to thank
+the team at Natural Resources Canada, especially Dustin, Angus, and Rebecca, for their help
+with fieldwork organization and logistics. A big thanks goes to Gabriel and André for providing
+the floating chamber, their reliable support in the field, and for making the time in Tuktoyaktuk so
+enjoyable.
+
+::: {layout="[22, 39, 39]"}
+![Happy about a successfully retrieved sediment core.](/pages/fieldwork/images/sedimentcore.JPEG)
+
+![Lake surface flux measurement with a "floating" chamber.](/pages/fieldwork/images/fluxes.JPEG)
+
+![Image of [Ibyuk](https://parks.canada.ca/lhn-nhs/nt/pingo) - Canada's tallest and the world's second-tallest pingo.](/pages/fieldwork/images/pingos.JPEG)
 :::

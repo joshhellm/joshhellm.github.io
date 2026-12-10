@@ -13,9 +13,13 @@ about:
       
 ---
 
-PhD Student in Biogeochemistry 
+***PhD Student in Biogeochemistry***
 
 Department of Geography, University of British Columbia | September 2026 - Present
+
+
+### Research
+My research is about vertical and lateral carbon fluxes of abrupt permafrost thaw, focusing specifically on retrogressive thaw slumps on the Peel Plateau located within the Gwich'in Settlement Region. In collaboration with the Gwich’in First Nation and [PermaC](https://permac.ca/), an Indigenous co-owned startup, I explore a mitigation strategy that aims to stabilize thaw slumps and repair the scarred landscape, by placing a biodegradable blanket on the exposed soil within thaw slumps.
 
 ### Education
 MSc Environmental Science, Stockholm University | 2026
@@ -23,3 +27,7 @@ MSc Environmental Science, Stockholm University | 2026
 MSc Chemistry, Heidelberg University | 2024
 
 BSc Chemistry, Heidelberg University | 2021
+
+
+
+
