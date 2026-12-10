@@ -15,8 +15,8 @@ On-board of Stockholms University’s research vessel Electra, I visited the fie
 ![On-board the research vessel Electra.](/pages/fieldwork/images/electra.JPEG)
 :::
 
-## Norunda Research Station 
+## Norunda Research Station
 
 We also visited the ICOS (Integrated Carbon Observation System) research station Norunda, which is located about 30km north of Uppsala. Established in 1994, this site hosts a 102 m high tower, which is equipped with micrometeorological instruments and greenhouse gas analyzers that continuously measure the exchange of CO2, CH4, energy, and water. We learned about the collection and analysis of these data, as well as the impact of clear-cutting on greenhouse gas dynamics and soil properties.
 
-![102 m high flux tower at [Norunda research station](https://www.icos-sweden.se/norunda) .](/pages/fieldwork/images/tower.JPEG){height=400px fig-align="left"}
+![102 m high flux tower at [Norunda research station](https://www.icos-sweden.se/norunda) .](/pages/fieldwork/images/tower.JPEG){height="400px" fig-align="left"}
