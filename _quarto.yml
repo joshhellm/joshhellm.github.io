@@ -21,7 +21,7 @@ website:
       background: light
       collapse-level: 2
       contents: 
-        - pages/fieldwork/tuktoyaktuk2026.qmd
+        - pages/fieldwork/tuktoyaktuk2025.qmd
         - pages/fieldwork/fieldschool.qmd
 
 
