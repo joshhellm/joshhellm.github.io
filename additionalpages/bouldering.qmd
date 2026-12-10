@@ -1,6 +1,0 @@
----
-title: "bouldering"
-format: html
----
-
-This is my climbing page

@@ -1,0 +1,22 @@
+---
+title: "Fieldschool"
+format: html
+---
+
+In Spring of 2026, as part of the Environmental Field Studies course at Stockholm University, I learned how to plan and execute environmental sampling campaigns and visited multiple research stations.
+
+## Askölaboratoriet
+
+On-board of Stockholms University’s research vessel Electra, I visited the field station Askölaboratoriet (Askö laboratory) on the small island and nature reserve Askö. As part of this three day trip, I learned ship- and shore-based marine field methods. Using the infrastructure on R/V Electra, we deployed a conductivity-temperature-depth instrument (CTD) and a sediment multi-corer, analyzed methane ebullition with a mid-water sonar EK 80, and used a Water Equilibration Gas Analyzer System (WEGAS) to analyze the sea-air flux of greenhouse gases. At the shore, we collected gravid amphipods and examined the effect of contaminants on their embryological development stages.
+
+::: {layout="[60, 40]"}
+![Stockholm University's [Askölaboratoriet](https://www.su.se/english/divisions/stockholm-university-baltic-sea-centre/infrastructure/asko-laboratory) on the small island of Askö in the Trosa archipelago south of Stockholm.](/pages/fieldwork/images/askölaboratoriet.JPEG)
+
+![On-board the research vessel Electra.](/pages/fieldwork/images/electra.JPEG)
+:::
+
+## Norunda Research Station 
+
+We also visited the ICOS (Integrated Carbon Observation System) research station Norunda, which is located about 30km north of Uppsala. Established in 1994, this site hosts a 102 m high tower, which is equipped with micrometeorological instruments and greenhouse gas analyzers that continuously measure the exchange of CO2, CH4, energy, and water. We learned about the collection and analysis of these data, as well as the impact of clear-cutting on greenhouse gas dynamics and soil properties.
+
+![102 m high flux tower at [Norunda research station](https://www.icos-sweden.se/norunda) .](/pages/fieldwork/images/tower.JPEG){height=400px fig-align="left"}

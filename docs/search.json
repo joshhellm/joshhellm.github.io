@@ -4,22 +4,22 @@
     "href": "index.html",
     "title": "Joshua Hellmann",
     "section": "",
-    "text": "I’m a PhD Student in Biogeochemistry at the University of British Columbia\n\nEducation\n\nSchool 1\nSchool 2\nSchool 3"
+    "text": "PhD Student in Biogeochemistry Department of Geography, University of British Columbia | September 2026 - Present\n\nEducation\nMSc Environmental Science, Stockholm University | 2026 MSc Chemistry, Heidelberg University | 2024 BSc Chemistry, Heidelberg University | 2021"
   },
   {
     "objectID": "additionalpages/bouldering.html",
     "href": "additionalpages/bouldering.html",
-    "title": "bouldering",
+    "title": "Bouldering",
     "section": "",
     "text": "This is my climbing page",
     "crumbs": [
-      "bouldering"
+      "Bouldering"
     ]
   },
   {
     "objectID": "additionalpages/baking.html",
     "href": "additionalpages/baking.html",
-    "title": "baking",
+    "title": "Baking",
     "section": "",
     "text": "This is my baking page",
     "crumbs": [
@@ -32,5 +32,75 @@
     "title": "Courses",
     "section": "",
     "text": "Here are some courses I’ve taken at UBC:\n\nSTAT545A\nSTAT545B\nGEOS500"
+  },
+  {
+    "objectID": "pages/tuktoyaktuk2026.html",
+    "href": "pages/tuktoyaktuk2026.html",
+    "title": "Tuktoyaktuk 2026",
+    "section": "",
+    "text": "![Stockholm Universities Askölaboratoriet](/images/aksölaboratoriet.JPEG)",
+    "crumbs": [
+      "Tuktoyaktuk 2026"
+    ]
+  },
+  {
+    "objectID": "pages/tuktoyaktuk2026.html#askölaboratoriet",
+    "href": "pages/tuktoyaktuk2026.html#askölaboratoriet",
+    "title": "Tuktoyaktuk 2026",
+    "section": "",
+    "text": "![Stockholm Universities Askölaboratoriet](/images/aksölaboratoriet.JPEG)",
+    "crumbs": [
+      "Tuktoyaktuk 2026"
+    ]
+  },
+  {
+    "objectID": "pages/fieldschool.html",
+    "href": "pages/fieldschool.html",
+    "title": "Fieldschool",
+    "section": "",
+    "text": "![Stockholm Universities Askölaboratoriet](images/askölaboratoriet.JPEG)",
+    "crumbs": [
+      "Fieldschool"
+    ]
+  },
+  {
+    "objectID": "pages/fieldschool.html#askölaboratoriet",
+    "href": "pages/fieldschool.html#askölaboratoriet",
+    "title": "Fieldschool",
+    "section": "",
+    "text": "![Stockholm Universities Askölaboratoriet](images/askölaboratoriet.JPEG)",
+    "crumbs": [
+      "Fieldschool"
+    ]
+  },
+  {
+    "objectID": "pages/fieldwork/fieldschool.html",
+    "href": "pages/fieldwork/fieldschool.html",
+    "title": "Fieldschool",
+    "section": "",
+    "text": "In Spring of 2026, as part of the Environmental Field Studies course at Stockholm University, I learned how to plan and execute environmental sampling campaigns and visited multiple research stations.",
+    "crumbs": [
+      "Fieldschool"
+    ]
+  },
+  {
+    "objectID": "pages/fieldwork/fieldschool.html#askölaboratoriet",
+    "href": "pages/fieldwork/fieldschool.html#askölaboratoriet",
+    "title": "Fieldschool",
+    "section": "Askölaboratoriet",
+    "text": "Askölaboratoriet\nOn-board of Stockholms University’s research vessel Electra, I visited the field station Askölaboratoriet (Askö laboratory) on the small island and nature reserve Askö. As part of this three day trip, I learned ship- and shore-based marine field methods. Using the infrastructure on R/V Electra, we deployed a conductivity-temperature-depth instrument (CTD) and a sediment multi-corer, analyzed methane ebullition with a mid-water sonar EK 80, and used a Water Equilibration Gas Analyzer System (WEGAS) to analyze the sea-air flux of greenhouse gases. At the shore, we collected gravid amphipods and examined the effect of contaminants on their embryological development stages.\n\n\n\n\n\n\nStockholm University’s Askölaboratoriet on the small island of Askö in the Trosa archipelago south of Stockholm.\n\n\n\n\n\n\n\nOn-board the research vessel Electra.",
+    "crumbs": [
+      "Fieldschool"
+    ]
+  },
+  {
+    "objectID": "pages/fieldwork/fieldschool.html#norunda-research-station",
+    "href": "pages/fieldwork/fieldschool.html#norunda-research-station",
+    "title": "Fieldschool",
+    "section": "Norunda Research Station",
+    "text": "Norunda Research Station\nWe also visited the ICOS (Integrated Carbon Observation System) research station Norunda, which is located about 30km north of Uppsala. Established in 1994, this site hosts a 102 m high tower, which is equipped with micrometeorological instruments and greenhouse gas analyzers that continuously measure the exchange of CO2, CH4, energy, and water. We learned about the collection and analysis of these data, as well as the impact of clear-cutting on greenhouse gas dynamics and soil properties.\n\n\n\n102 m high flux tower at Norunda research station .",
+    "crumbs": [
+      "Fieldschool"
+    ]
   }
 ]

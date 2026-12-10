@@ -3,7 +3,7 @@ project:
   output-dir: docs
 
 website:
-  title: "Welcome!"
+  title: "Joshua Hellmann"
   navbar:
     background: primary
     search: true
@@ -12,18 +12,18 @@ website:
         text: " " # empty name for home directory so icon is displayed
         icon: house-door-fill #icons.getbootstrap.com
       - courses.qmd
-      - sidebar:hobbies
+      - sidebar:fieldwork
       
   sidebar:
-    - id: hobbies
-      title: "Hobbies"
+    - id: fieldwork
+      title: "Fieldwork"
       style: "docked"
       background: light
       collapse-level: 2
       contents: 
-        - href: additionalpages/baking.qmd
-          text: "Baking"
-        - additionalpages/bouldering.qmd
+        - pages/fieldwork/tuktoyaktuk2026.qmd
+        - pages/fieldwork/fieldschool.qmd
+
 
 
 format:
@@ -32,7 +32,7 @@ format:
       - cosmo
       - brand
     css: styles.css
-    toc: true # include table of contents for long pages
+    toc: false # use true to include table of contents for long pages
 
 editor: visual
 
